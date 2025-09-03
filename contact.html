@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Continent Consultant</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+
+
+
+<link rel="stylesheet" href="assets/css/global.css">
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script defer src="assets/js/global.js"></script>
+</head>
+<body>
+  <section class="hero container section-xl">
+    <span class="badge">Call to Action</span>
+    <h1>Tell us what you need — we’ll take it from here.</h1>
+    <p>Fill the form and our team will contact you promptly.</p>
+    <div class="hero-overlay"></div>
+  </section>
+  <section class="section container section-xl">
+    <div class="grid grid-2">
+      <form class="reveal" action="https://formspree.io/f/mrbaeoyk" method="POST">
+        <input type="hidden" name="_subject" value="New Inquiry from Continent Consultant Website">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" required>
+        <label for="phone">Contact No.</label>
+        <input id="phone" type="tel" name="phone" required>
+        <label for="service" >Select Service</label>
+        <select id="service" name="service" required style="background-color: rgb(40, 57, 93);">
+          <option value="">— Please choose —</option>
+          <option>Education</option>
+          <option>Accountancy</option>
+          <option>Auditing</option>
+          <option>Taxation</option>
+          <option>Marketing</option>
+          <option>Procuring</option>
+          <option>Human Resources</option>
+          <option>Information Technology</option>
+          <option>Research & Development</option>
+          <option>Chemical Engineering</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+        <div class="actions mt-4">
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </div>
+        <p class="small mt-2" style="color:var(--muted)">Note:  <b>Add relevant data to avoid any inconvenience</b> .</p>
+      </form>
+      <div class="card reveal">
+        <h3>Contact Details</h3>
+        <p>Email: continentconsultant.com</p>
+        <p>Phone: +92-333-8774498</p>
+        <p>Location: RYK, Pakistan — Serving clients worldwide.</p>
+        <h3 class="mt-4">Office Hours</h3>
+        <p>Mon–Sat: 9:00 – 18:00 (PKT)</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
